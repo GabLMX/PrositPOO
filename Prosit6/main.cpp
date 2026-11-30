@@ -51,6 +51,8 @@ int main(void){
     /*
     Cette calculatrice fonctionne mais ne prend pas en compte la priorité des * ou des / (exemple: première expression),
     et notamment on ne peut pas avoir d'entiers négatifs dans le string initial.
+    
+    On n'est censé n'avoir que des expressions à deux termes (ex: (a+(b-(c*d))) ).
     */
 
     return 0;

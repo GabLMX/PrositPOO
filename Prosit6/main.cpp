@@ -38,7 +38,7 @@ void clean(){
 
 
 int main(void){
-    cout << "Première expression: " << resoudre( "(55/3+(7*2-3)-13)" ) << ".\n";
+    cout << "Première expression: " << resoudre( "(55/(7*2-3)-13)" ) << ".\n";
     clean();
 
     cout << "Deuxième expression: " << resoudre( "(2-(3+3))" ) << ".\n";
@@ -46,6 +46,11 @@ int main(void){
 
     cout << "Troisième expression: " << resoudre( "(77-55)" ) << ".\n";
     clean();
+
+    cout << "Quatrième expression: " << resoudre( "(77-(55*3)+2)" ) << ".\n";
+    clean();
+    //Si on inverse le sens du calcul dans Calculation.cpp (operandeA - operandeB) alors la quatrième expression devient correcte.
+    //Mais alors la première et troisième cessent de fonctionner correctement.
 
     //Conclusion:
     /*
